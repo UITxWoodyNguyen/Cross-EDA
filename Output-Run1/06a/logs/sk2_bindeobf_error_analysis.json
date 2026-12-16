@@ -1,0 +1,68 @@
+{
+  "total": 22,
+  "phase1_errors": {
+    "type_or_symbol_error": 12,
+    "none": 8,
+    "other_compile_error": 2
+  },
+  "phase2_errors": {
+    "type_or_symbol_error": 18,
+    "other_compile_error": 4
+  },
+  "transition_stats": {
+    "fixed_compile_by_phase2": 0,
+    "broken_compile_by_phase2": 8,
+    "both_ok": 0,
+    "both_fail": 14
+  },
+  "broken_examples": [
+    {
+      "sample_id": "1274c8c69d739067",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpj5p89eml/cand.c: In function \u2018intfunc1\u2019:\n/tmp/tmpj5p89eml/cand.c:50:29: error: \u2018inti\u2019 undeclared (first use in this function); did you mean \u2018intm\u2019?\n   50 | intfunc1(doublex,intn,intm){inti;intj;intk;booll;intresult;intresult1;intresult2;i=n;j=m;k=i/j;l=i%j==0;if(l){result=k;}else{result=k+1;"
+    },
+    {
+      "sample_id": "8b1956ae9fcc670b",
+      "obfuscation_type": "FLA",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpammtwyi5/cand.c: In function \u2018intfunc1\u2019:\n/tmp/tmpammtwyi5/cand.c:50:16: error: \u2018intr\u2019 undeclared (first use in this function); did you mean \u2018intx\u2019?\n   50 | intfunc1(intx){intr;intr1;intr2;intr3;r3=-2057058249;while(1){switch(r3){case-1612695444:gotoB1;case-1276649137:r=536602716;if((x%4)==0)"
+    },
+    {
+      "sample_id": "b23cbfe299b55e2d",
+      "obfuscation_type": "ImmMove",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp83d99ulg/cand.c: In function \u2018intfunc1\u2019:\n/tmp/tmp83d99ulg/cand.c:50:12: error: \u2018inta\u2019 undeclared (first use in this function); did you mean \u2018int\u2019?\n   50 | intfunc1(){inta;intb;intc;doublex1;doublex2;doublef;scanf(\"%d%d%d%lf%lf%lf\",&a,&b,&c,&x1,&x2,&f);func0(a,b,0);printf(\"%lf\\n\",x1);return0;"
+    },
+    {
+      "sample_id": "0d630db11b1c134c",
+      "obfuscation_type": "ImmMove",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpge8ksksn/cand.c: In function \u2018intfunc1\u2019:\n/tmp/tmpge8ksksn/cand.c:50:32: error: \u2018intarr\u2019 undeclared (first use in this function)\n   50 | intfunc1(intmin,intmax,intnum){intarr[3];arr[2]=0;scanf(\"%d%d%d\",arr,&max,&min);if(arr[0]>=max&&max>=min){min+=arr[0]-max;}elseif(arr[0]>=min&&min>=max){max"
+    },
+    {
+      "sample_id": "e45a420e74a873b5",
+      "obfuscation_type": "ImmMove",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp0cbjzjc9/cand.c: In function \u2018intfunc1\u2019:\n/tmp/tmp0cbjzjc9/cand.c:50:51: error: \u2018staticintarr\u2019 undeclared (first use in this function)\n   50 | intfunc1(intarg1,intarg2,intarg3,intarg4,intarg5){staticintarr[]={1,2,3,4,5};intarr2[2];arr2[1]=0;func2(arr,arr2);func2(arr,&arg5);func2(arr,&arg4);fu"
+    },
+    {
+      "sample_id": "78422c20d875de29",
+      "obfuscation_type": "ImmMove_SUB",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp9vysvxyx/cand.c: In function \u2018unsignedlonglongfunc1\u2019:\n/tmp/tmp9vysvxyx/cand.c:50:45: error: \u2018unsignedlonglongvar0\u2019 undeclared (first use in this function); did you mean \u2018unsignedlonglongarg1\u2019?\n   50 | unsignedlonglongfunc1(unsignedlonglongarg1){unsignedlonglongvar0=arg1;var0=~var0^(var0>>1);"
+    },
+    {
+      "sample_id": "c07e445e5ff661ca",
+      "obfuscation_type": "MBA",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmp7don0iyh/cand.c:50:18: error: expected \u2018)\u2019 before \u2018char\u2019\n   50 | voidmain(intargc,char**argv,char**envp){inta[11][11];inti=0;intj=0;scanf(\"%d\",&i);for(j=0;j<11;j+=2){for(i=0;i<11;i+=2){scanf(\"%d\",&a[j][i]);}}if(dfs(0,0,0)==0){}return;}\n      |                  ^~~~\n      |                  )"
+    },
+    {
+      "sample_id": "a8eaa52841accc80",
+      "obfuscation_type": "Opaque",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpmmnxeajm/cand.c: In function \u2018voidfunc1\u2019:\n/tmp/tmpmmnxeajm/cand.c:50:25: error: \u2018intx\u2019 undeclared (first use in this function); did you mean \u2018int\u2019?\n   50 | voidfunc1(int*a,char*b){intx[10];inty[10];charx1[32];charx2[32];char*p;inti;p=b;x[0]=0;y[0]=1;for(i=1;i<10;i++){x[i]=0;y[i]=0;}while(*p)"
+    }
+  ]
+}

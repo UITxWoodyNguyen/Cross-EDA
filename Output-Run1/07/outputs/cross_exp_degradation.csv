@@ -1,0 +1,13 @@
+dataset_group,obfuscation_type,decompiler_broken,obf_loc,sk2_p1_nonempty,sk2_p2_nonempty,ad_pseudocode_turn1_ok,ad_pseudocode_final_ok,ad_pseudocode_stuck,ad_pseudocode_crash_absence,ad_pseudocode_divergent,ad_raw_asm_turn1_ok,ad_raw_asm_final_ok,ad_raw_asm_stuck,ad_raw_asm_crash_absence,ad_raw_asm_divergent
+Malware,UNKNOWN,0.0,16.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,,,,,
+MultiLevel,BCF,0.0,66.333,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+MultiLevel,BCF_FLA_MBA_ImmMove_Opaque_SUB,0.0,67.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+MultiLevel,BCF_ImmMove_Opaque,0.0,255.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0
+MultiLevel,BCF_MBA_ImmMove_Opaque_SUB,0.0,35.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,,
+MultiLevel,BCF_MBA_Opaque_SUB,0.0,39.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,,,,,
+MultiLevel,FLA,0.0,153.5,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+MultiLevel,ImmMove,0.0,37.75,1.0,1.0,0.25,0.25,0.75,0.0,0.0,0.5,0.5,0.5,0.0,0.5
+MultiLevel,ImmMove_SUB,0.0,18.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+MultiLevel,MBA,0.0,262.0,1.0,1.0,0.5,0.5,0.5,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+MultiLevel,Opaque,0.0,135.5,1.0,1.0,0.5,0.5,0.5,0.0,0.0,,,,,
+MultiLevel,SUB,0.0,21.667,1.0,1.0,0.667,0.667,0.333,0.0,0.0,1.0,1.0,0.0,0.0,0.0
