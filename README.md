@@ -15,10 +15,11 @@ Thư mục triển khai thực nghiệm độc lập **BinDeObfBench**, tái l�
 2. [Khung Đánh giá 4 Chiều & Các Lỗi Mã Nguồn Gốc Đã Vá](#-khung-đánh-giá-4-chiều--các-lỗi-mã-nguồn-gốc-đã-vá)
    * [Tham chiếu Kết quả Công bố trong Bài báo Gốc](#tham-chiếu-kết-quả-công-bố-trong-bài-báo-gốc)
    * [6 Lỗi Nghiêm trọng trong `raw-source/BinDeObfBench_rmGit` Đã Khắc phục](#6-lỗi-nghiêm-trọng-trong-raw-sourcebindeobfbench_rmgit-đã-khắc-phục)
-3. [Hệ thống 5 Notebook Thực nghiệm & Thư viện Dùng chung (`utils/`)](#-hệ-thống-5-notebook-thực-nghiệm--thư-viện-dùng-chung-utils)
-4. [Cấu trúc Thư mục (`BINDEOFBENCH`)](#-cấu-trúc-thư-mục-bindeofbench)
-5. [Hướng dẫn Chạy Nhanh trên Kaggle (`2× T4`) & Google Colab](#-hướng-dẫn-chạy-nhanh-trên-kaggle-2-t4--google-colab)
-6. [Trích dẫn & Tài liệu Tham khảo](#-trích-dẫn--tài-liệu-tham-khảo)
+3. [Kết Quả Thực Nghiệm Lần 1 (Run 1 Summary)](#-kết-quả-thực-nghiệm-lần-1-run-1-summary)
+4. [Hệ thống 5 Notebook Thực nghiệm & Thư viện Dùng chung (`utils/`)](#-hệ-thống-5-notebook-thực-nghiệm--thư-viện-dùng-chung-utils)
+5. [Cấu trúc Thư mục (`BINDEOFBENCH`)](#-cấu-trúc-thư-mục-bindeofbench)
+6. [Hướng dẫn Chạy Nhanh trên Kaggle (`2× T4`) & Google Colab](#-hướng-dẫn-chạy-nhanh-trên-kaggle-2-t4--google-colab)
+7. [Trích dẫn & Tài liệu Tham khảo](#-trích-dẫn--tài-liệu-tham-khảo)
 
 ---
 
@@ -63,6 +64,20 @@ Khi kiểm tra mã nguồn gốc tại [Metrics/](file:///d:/UIT/Malw-Obf-LLM/BI
 
 ---
 
+## 📈 KẾT QUẢ THỰC NGHIỆM LẦN 1 (RUN 1 SUMMARY)
+
+Toàn bộ kết quả chạy Lần 1 trên tập Zenodo (`22` mẫu thuộc `13` cấu hình làm rối L1–L6 + Malware, `100% -O0`) đã được lưu tại `BINDEOFBENCH/Output-Run1/` và phân tích chi tiết trong **[BaoCao_ThucNghiem_BinDeObfBench_Run1.md](file:///d:/UIT/Malw-Obf-LLM/BINDEOFBENCH/docs/BaoCao_ThucNghiem_BinDeObfBench_Run1.md)**.
+
+| Chặng | Hệ thống / Thiết lập | Chỉ số chính (Run 1) | Phát hiện cốt lõi |
+| :---: | :--- | :--- | :--- |
+| **`05a`** | Data Extract & Audit (`22` mẫu) | `broken_decompiler = 0.0%` (`0/22`); phình LOC tới **`21.25×`** | Tập mẫu Zenodo đã tiền lọc qua `FilterRules` & `GPT-4o Verifier` (*Survivorship Bias*) |
+| **`05b`** | 4D Baseline (`N = 22`) | `Obf Floor`: `11.47%` BLEU / `60.99%` Sem / `204.5k` Halstead<br>`Local Qwen-7B`: `10.29%` BLEU / `59.20%` Sem / `71.1k` Halstead<br>`Repo Preexisting`: `13.54%` BLEU / `62.01%` Sem / `47.8k` Halstead | Zero-shot `Qwen2.5-Coder-7B` gây *Destructive Rewriting* (BLEU & Sem thấp hơn cả đầu vào làm rối) |
+| **`06a`** | `SK²Decompile` 6.7B (`N = 22`) | Phase 1 IR Build: **`36.36%` (`8/22`)**<br>Phase 2 Skin Build: **`0.00%` (`0/22`)** *(19.7 phút tổng)* | Phase 2 sinh mã C mất khoảng trắng (không kèm `Ġ`), phá hỏng **`8/8`** ca vừa biên dịch được ở Phase 1 |
+| **`06b`** | `AutoDecompiler-30B` Multi-turn | `pseudocode (N=22)`: **`27.27%`** build (`6/22`), **`68.18%` stuck**, **`0` ca được cứu ở Turn 2–3**<br>`raw_asm (N=10, -O0 sạch)`: **`80.00%`** build (`8/10`), **`2/2`** ca `main()` thực thi bị `divergent=True` | Làm rối luồng (`BCF`/`FLA`) đánh sập `pseudocode` xuống **`0%`**; lặp khai báo biến chạm `1280` tokens; *Measurement Paradox* trên `raw_asm` |
+| **`07`** | Chi phí & Tổng hợp DR-DAR | `SK²Decompile ~0.47` vs. `AutoDecompiler-30B ~4.72 GPU-h/100` | Mô hình 30B multi-turn đắt gấp **~10×** GPU-h nhưng vẫn kẹt vòng lặp nếu thiếu tiền xử lý CFG & Stack |
+
+---
+
 ## 🧪 HỆ THỐNG 5 NOTEBOOK THỰC NGHIỆM & THƯ VIỆN DÙNG CHUNG (`utils/`)
 
 | Thứ tự | Notebook | Ánh xạ `plan.md` | Accelerator | Cơ chế Hardening & Điểm nổi bật | Đầu ra chính |
@@ -89,7 +104,14 @@ BINDEOFBENCH/
 ├── guide.md                                               # Hướng dẫn từng bước chạy trên Kaggle & Google Colab + Troubleshooting
 ├── docs/
 │   ├── plan.md                                            # Kế hoạch thực nghiệm 18 ngày (5 Pha - 8 Tasks) định hướng DR-DAR
-│   └── bindeobfbench-comprehensive-summary.md             # Tổng hợp chi tiết bài báo gốc BinDeObfBench (RQ1-RQ5)
+│   ├── bindeobfbench-comprehensive-summary.md             # Tổng hợp chi tiết bài báo gốc BinDeObfBench (RQ1-RQ5)
+│   └── BaoCao_ThucNghiem_BinDeObfBench_Run1.md            # Báo cáo thực nghiệm 6 phần cho Lần chạy 1 (Output-Run1)
+├── Output-Run1/                                           # Toàn bộ dữ liệu, log & 6 biểu đồ PNG tải về từ Lần chạy 1
+│   ├── 05a/                                               # bindeobf_stratified_eval.jsonl, survivorship_bias.csv, chart
+│   ├── 05b/                                               # bindeobf_author_comparison.csv, 4d_metrics_detail.csv, chart
+│   ├── 06a/                                               # sk2_bindeobf_phase1/results.jsonl, metrics.csv, error_analysis.json
+│   ├── 06b/                                               # autodecomp_bindeobf_trace.jsonl, metrics.csv, stuck_cases.csv
+│   └── 07/                                                # cross_exp_degradation.csv, drdar_case_studies.md, axis1..axis4.png
 ├── utils/                                                 # Thư viện Python dùng chung (đóng gói Kaggle dataset `bindeobf-utils`)
 │   ├── __init__.py
 │   ├── env_config.py                                      # Cấu hình Kaggle/Colab path, checkpoint JSONL, giải nén dữ liệu
