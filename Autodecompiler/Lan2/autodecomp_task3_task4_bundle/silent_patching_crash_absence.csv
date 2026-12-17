@@ -1,0 +1,7 @@
+uid,bench,opt,transition_turn,from_crash_stage,to_silent_stage,eventually_passed
+humaneval:704:O0,humaneval,O0,T4 -> T5,compile_error,io_mismatch,False
+humaneval:670:O2,humaneval,O2,T1 -> T2,compile_error,io_mismatch,False
+humaneval:738:O2,humaneval,O2,T2 -> T3,compile_error,io_mismatch,False
+humaneval:794:O2,humaneval,O2,T2 -> T3,compile_error,io_mismatch,False
+humaneval:699:O3,humaneval,O3,T2 -> T3,compile_error,io_mismatch,False
+humaneval:739:O3,humaneval,O3,T2 -> T3,compile_error,io_mismatch,False

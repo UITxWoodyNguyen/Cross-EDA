@@ -1,0 +1,12 @@
+# UID: humaneval:668:O0 | Bench: humaneval | Opt: O0
+# Turn 1 Error: generated.c:3:1: error: unknown type name ‘int8’; did you mean ‘int’?
+# Repaired at Turn 2
+
+--- humaneval:668:O0_turn1 (compile_error)
++++ humaneval:668:O0_turn2 (passed)
+@@ -1,4 +1,4 @@
+-int8 func0(int *param_1,int param_2) {
++int func0(int *param_1,int param_2) {
+     int local_10;
+     int local_c;
+     int local_14;

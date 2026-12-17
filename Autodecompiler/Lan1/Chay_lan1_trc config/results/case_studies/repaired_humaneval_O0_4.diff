@@ -1,0 +1,22 @@
+# UID: humaneval:756:O0 | Bench: humaneval | Opt: O0
+# Turn 1 Error: generated.c:5:5: error: unknown type name ‘int4’; did you mean ‘int’?
+generated.c:6:5: error: unknown type name ‘int4’; did you mean ‘int’?
+generated.c:7:5: error: unknown type name ‘int4’; did you mean ‘int’?
+generated.c:8:5: error: unknown type name ‘int4’; did you mean ‘int’?
+# Repaired at Turn 2
+
+--- humaneval:756:O0_turn1 (compile_error)
++++ humaneval:756:O0_turn2 (passed)
+@@ -1,8 +1,8 @@
+ int* func0(int param_1,int* param_2) {
+-    int4 i0;
+-    int4 i1;
+-    int4 i2;
+-    int4 i3;
++    int i0;
++    int i1;
++    int i2;
++    int i3;
+     int* ax;
+     ax = (int*)(malloc(64 * sizeof(int)));
+     i0 = param_1;

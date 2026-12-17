@@ -1,0 +1,5 @@
+turn_limit,reexe_pct,gain_vs_T1_pct,avg_turns_used,avg_wall_sec,avg_prompt_tokens,avg_completion_tokens,avg_total_tokens,gain_per_extra_turn_pct
+1,30.95,0.0,1.0,6.92,477.6,418.6,896.2,0.0
+3,36.67,5.71,2.31,16.32,2083.9,982.7,3066.6,4.35
+4,36.67,5.71,2.89,19.94,2899.7,1182.2,4081.9,3.02
+5,36.67,5.71,3.47,23.64,3699.8,1393.5,5093.2,2.32

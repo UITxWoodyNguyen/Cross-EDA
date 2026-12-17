@@ -1,0 +1,11 @@
+,count,pct
+error: ‘uint8_t’ was not declared in this scope,3,6.12
+error: variable or field ‘ringbuffer_reset_size’ declared void,2,4.08
+error: cannot convert ‘TYPE_1__*’ {aka ‘TYPE_3__*’} to ‘double*’,2,4.08
+error: invalid use of incomplete type ‘struct rubberband_resampler’,2,4.08
+error: variable or field ‘CPhidgetPHSensor_getPacket’ declared void,2,4.08
+error: too few arguments to function ‘long int op_sb3d(void*)’,1,2.04
+error: ‘uint32_t’ was not declared in this scope,1,2.04
+error: invalid use of incomplete type ‘struct CLOCK’,1,2.04
+error: ‘struct bstp_state’ has no member named ‘bs_infois’,1,2.04
+Error: previous CFI entry not closed (missing .cfi_endproc),1,2.04

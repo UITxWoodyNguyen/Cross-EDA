@@ -1,0 +1,6 @@
+final_stage,count,pct
+compile_error,76,59.84
+io_mismatch,24,18.9
+excessive_length,15,11.81
+runtime_error,11,8.66
+server_error,1,0.79

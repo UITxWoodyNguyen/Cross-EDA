@@ -1,0 +1,16 @@
+bench,turn,samples,build_rate_pct,matched_rate_pct,divergence_gap_pct
+ALL,Turn 1,210,46.67,30.95,15.72
+ALL,Turn 2,210,53.81,36.67,17.14
+ALL,Turn 3,210,56.19,36.67,19.52
+ALL,Turn 4,210,56.19,36.67,19.52
+ALL,Turn 5,210,56.19,36.67,19.52
+exebench,Turn 1,70,28.57,18.57,10.0
+exebench,Turn 2,70,30.0,21.43,8.57
+exebench,Turn 3,70,30.0,21.43,8.57
+exebench,Turn 4,70,30.0,21.43,8.57
+exebench,Turn 5,70,30.0,21.43,8.57
+humaneval,Turn 1,140,55.71,37.14,18.57
+humaneval,Turn 2,140,65.71,44.29,21.42
+humaneval,Turn 3,140,69.29,44.29,25.0
+humaneval,Turn 4,140,69.29,44.29,25.0
+humaneval,Turn 5,140,69.29,44.29,25.0

@@ -1,0 +1,5480 @@
+{
+  "matrix": [
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "opt": "ALL",
+      "samples": 210,
+      "turn1_recom_pct": 46.67,
+      "turn1_reexe_pct": 30.95,
+      "final_recom_pct": 46.67,
+      "final_reexe_pct": 30.95,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 6.92,
+      "avg_total_tokens": 896.2
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "opt": "ALL",
+      "samples": 210,
+      "turn1_recom_pct": 46.67,
+      "turn1_reexe_pct": 30.95,
+      "final_recom_pct": 56.19,
+      "final_reexe_pct": 36.67,
+      "gain_recom_pct": 9.52,
+      "gain_reexe_pct": 5.71,
+      "avg_turns_used": 2.31,
+      "avg_wall_seconds": 16.32,
+      "avg_total_tokens": 3066.6
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "opt": "ALL",
+      "samples": 210,
+      "turn1_recom_pct": 46.67,
+      "turn1_reexe_pct": 30.95,
+      "final_recom_pct": 56.19,
+      "final_reexe_pct": 36.67,
+      "gain_recom_pct": 9.52,
+      "gain_reexe_pct": 5.71,
+      "avg_turns_used": 2.89,
+      "avg_wall_seconds": 19.94,
+      "avg_total_tokens": 4081.9
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "opt": "ALL",
+      "samples": 210,
+      "turn1_recom_pct": 46.67,
+      "turn1_reexe_pct": 30.95,
+      "final_recom_pct": 56.19,
+      "final_reexe_pct": 36.67,
+      "gain_recom_pct": 9.52,
+      "gain_reexe_pct": 5.71,
+      "avg_turns_used": 3.47,
+      "avg_wall_seconds": 23.64,
+      "avg_total_tokens": 5093.2
+    }
+  ],
+  "breakdown": [
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "opt": "O0",
+      "samples": 70,
+      "turn1_recom_pct": 38.57,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 38.57,
+      "final_reexe_pct": 31.43,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 4.61,
+      "avg_total_tokens": 678.1
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 60.0,
+      "final_reexe_pct": 37.14,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 6.82,
+      "avg_total_tokens": 965.2
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 60.0,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 9.53,
+      "avg_total_tokens": 1177.4
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "opt": "O3",
+      "samples": 70,
+      "turn1_recom_pct": 41.43,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 41.43,
+      "final_reexe_pct": 22.86,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 7.97,
+      "avg_total_tokens": 939.2
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "opt": "ALL",
+      "samples": 70,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 18.57,
+      "final_recom_pct": 28.57,
+      "final_reexe_pct": 18.57,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 4.27,
+      "avg_total_tokens": 458.2
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 28.57,
+      "final_reexe_pct": 22.86,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 4.13,
+      "avg_total_tokens": 552.7
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 14.29,
+      "final_recom_pct": 28.57,
+      "final_reexe_pct": 14.29,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 4.42,
+      "avg_total_tokens": 363.7
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "opt": "ALL",
+      "samples": 140,
+      "turn1_recom_pct": 55.71,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 55.71,
+      "final_reexe_pct": 37.14,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 8.24,
+      "avg_total_tokens": 1115.2
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 48.57,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 48.57,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 5.09,
+      "avg_total_tokens": 803.5
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 60.0,
+      "final_reexe_pct": 37.14,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 6.82,
+      "avg_total_tokens": 965.2
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 60.0,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 9.53,
+      "avg_total_tokens": 1177.4
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 54.29,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 54.29,
+      "final_reexe_pct": 31.43,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 0.0,
+      "avg_turns_used": 1.0,
+      "avg_wall_seconds": 11.52,
+      "avg_total_tokens": 1514.7
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "opt": "O0",
+      "samples": 70,
+      "turn1_recom_pct": 38.57,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 51.43,
+      "final_reexe_pct": 41.43,
+      "gain_recom_pct": 12.86,
+      "gain_reexe_pct": 10.0,
+      "avg_turns_used": 2.27,
+      "avg_wall_seconds": 11.46,
+      "avg_total_tokens": 2384.8
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 65.71,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 5.71,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.23,
+      "avg_wall_seconds": 15.77,
+      "avg_total_tokens": 3197.5
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 42.86,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.17,
+      "avg_wall_seconds": 21.02,
+      "avg_total_tokens": 3623.7
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "opt": "O3",
+      "samples": 70,
+      "turn1_recom_pct": 41.43,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 50.0,
+      "final_reexe_pct": 27.14,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 4.29,
+      "avg_turns_used": 2.47,
+      "avg_wall_seconds": 19.1,
+      "avg_total_tokens": 3404.5
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "opt": "ALL",
+      "samples": 70,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 18.57,
+      "final_recom_pct": 30.0,
+      "final_reexe_pct": 21.43,
+      "gain_recom_pct": 1.43,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.6,
+      "avg_wall_seconds": 12.64,
+      "avg_total_tokens": 2134.9
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 28.57,
+      "final_reexe_pct": 25.71,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.51,
+      "avg_wall_seconds": 9.8,
+      "avg_total_tokens": 2067.5
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 14.29,
+      "final_recom_pct": 31.43,
+      "final_reexe_pct": 17.14,
+      "gain_recom_pct": 2.86,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.69,
+      "avg_wall_seconds": 15.48,
+      "avg_total_tokens": 2202.2
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "opt": "ALL",
+      "samples": 140,
+      "turn1_recom_pct": 55.71,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 69.29,
+      "final_reexe_pct": 44.29,
+      "gain_recom_pct": 13.57,
+      "gain_reexe_pct": 7.14,
+      "avg_turns_used": 2.17,
+      "avg_wall_seconds": 18.16,
+      "avg_total_tokens": 3532.5
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 48.57,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 74.29,
+      "final_reexe_pct": 57.14,
+      "gain_recom_pct": 25.71,
+      "gain_reexe_pct": 17.14,
+      "avg_turns_used": 2.03,
+      "avg_wall_seconds": 13.12,
+      "avg_total_tokens": 2702.0
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 65.71,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 5.71,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.23,
+      "avg_wall_seconds": 15.77,
+      "avg_total_tokens": 3197.5
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 42.86,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.17,
+      "avg_wall_seconds": 21.02,
+      "avg_total_tokens": 3623.7
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 54.29,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 37.14,
+      "gain_recom_pct": 14.29,
+      "gain_reexe_pct": 5.71,
+      "avg_turns_used": 2.26,
+      "avg_wall_seconds": 22.72,
+      "avg_total_tokens": 4606.8
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "opt": "O0",
+      "samples": 70,
+      "turn1_recom_pct": 38.57,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 51.43,
+      "final_reexe_pct": 41.43,
+      "gain_recom_pct": 12.86,
+      "gain_reexe_pct": 10.0,
+      "avg_turns_used": 2.84,
+      "avg_wall_seconds": 14.14,
+      "avg_total_tokens": 3261.4
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 65.71,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 5.71,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.77,
+      "avg_wall_seconds": 19.01,
+      "avg_total_tokens": 4194.7
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 42.86,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.63,
+      "avg_wall_seconds": 23.96,
+      "avg_total_tokens": 4519.7
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "opt": "O3",
+      "samples": 70,
+      "turn1_recom_pct": 41.43,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 50.0,
+      "final_reexe_pct": 27.14,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 4.29,
+      "avg_turns_used": 3.13,
+      "avg_wall_seconds": 24.2,
+      "avg_total_tokens": 4627.1
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "opt": "ALL",
+      "samples": 70,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 18.57,
+      "final_recom_pct": 30.0,
+      "final_reexe_pct": 21.43,
+      "gain_recom_pct": 1.43,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.39,
+      "avg_wall_seconds": 17.11,
+      "avg_total_tokens": 3201.3
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 28.57,
+      "final_reexe_pct": 25.71,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.26,
+      "avg_wall_seconds": 12.52,
+      "avg_total_tokens": 2935.8
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 14.29,
+      "final_recom_pct": 31.43,
+      "final_reexe_pct": 17.14,
+      "gain_recom_pct": 2.86,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.51,
+      "avg_wall_seconds": 21.71,
+      "avg_total_tokens": 3466.7
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "opt": "ALL",
+      "samples": 140,
+      "turn1_recom_pct": 55.71,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 69.29,
+      "final_reexe_pct": 44.29,
+      "gain_recom_pct": 13.57,
+      "gain_reexe_pct": 7.14,
+      "avg_turns_used": 2.64,
+      "avg_wall_seconds": 21.36,
+      "avg_total_tokens": 4522.2
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 48.57,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 74.29,
+      "final_reexe_pct": 57.14,
+      "gain_recom_pct": 25.71,
+      "gain_reexe_pct": 17.14,
+      "avg_turns_used": 2.43,
+      "avg_wall_seconds": 15.76,
+      "avg_total_tokens": 3587.0
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 65.71,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 5.71,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.77,
+      "avg_wall_seconds": 19.01,
+      "avg_total_tokens": 4194.7
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 42.86,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 2.63,
+      "avg_wall_seconds": 23.96,
+      "avg_total_tokens": 4519.7
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 54.29,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 37.14,
+      "gain_recom_pct": 14.29,
+      "gain_reexe_pct": 5.71,
+      "avg_turns_used": 2.74,
+      "avg_wall_seconds": 26.69,
+      "avg_total_tokens": 5787.4
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "opt": "O0",
+      "samples": 70,
+      "turn1_recom_pct": 38.57,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 51.43,
+      "final_reexe_pct": 41.43,
+      "gain_recom_pct": 12.86,
+      "gain_reexe_pct": 10.0,
+      "avg_turns_used": 3.41,
+      "avg_wall_seconds": 17.31,
+      "avg_total_tokens": 4140.6
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 65.71,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 5.71,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.31,
+      "avg_wall_seconds": 22.05,
+      "avg_total_tokens": 5199.1
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 42.86,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.09,
+      "avg_wall_seconds": 28.15,
+      "avg_total_tokens": 5484.8
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "opt": "O3",
+      "samples": 70,
+      "turn1_recom_pct": 41.43,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 50.0,
+      "final_reexe_pct": 27.14,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 4.29,
+      "avg_turns_used": 3.79,
+      "avg_wall_seconds": 28.51,
+      "avg_total_tokens": 5797.2
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "opt": "ALL",
+      "samples": 70,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 18.57,
+      "final_recom_pct": 30.0,
+      "final_reexe_pct": 21.43,
+      "gain_recom_pct": 1.43,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 4.17,
+      "avg_wall_seconds": 20.74,
+      "avg_total_tokens": 4213.2
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 22.86,
+      "final_recom_pct": 28.57,
+      "final_reexe_pct": 25.71,
+      "gain_recom_pct": 0.0,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 4.0,
+      "avg_wall_seconds": 15.21,
+      "avg_total_tokens": 3806.2
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 28.57,
+      "turn1_reexe_pct": 14.29,
+      "final_recom_pct": 31.43,
+      "final_reexe_pct": 17.14,
+      "gain_recom_pct": 2.86,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 4.34,
+      "avg_wall_seconds": 26.28,
+      "avg_total_tokens": 4620.1
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "opt": "ALL",
+      "samples": 140,
+      "turn1_recom_pct": 55.71,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 69.29,
+      "final_reexe_pct": 44.29,
+      "gain_recom_pct": 13.57,
+      "gain_reexe_pct": 7.14,
+      "avg_turns_used": 3.11,
+      "avg_wall_seconds": 25.09,
+      "avg_total_tokens": 5533.3
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "opt": "O0",
+      "samples": 35,
+      "turn1_recom_pct": 48.57,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 74.29,
+      "final_reexe_pct": 57.14,
+      "gain_recom_pct": 25.71,
+      "gain_reexe_pct": 17.14,
+      "avg_turns_used": 2.83,
+      "avg_wall_seconds": 19.41,
+      "avg_total_tokens": 4474.9
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "opt": "O1",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 37.14,
+      "final_recom_pct": 65.71,
+      "final_reexe_pct": 40.0,
+      "gain_recom_pct": 5.71,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.31,
+      "avg_wall_seconds": 22.05,
+      "avg_total_tokens": 5199.1
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "opt": "O2",
+      "samples": 35,
+      "turn1_recom_pct": 60.0,
+      "turn1_reexe_pct": 40.0,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 42.86,
+      "gain_recom_pct": 8.57,
+      "gain_reexe_pct": 2.86,
+      "avg_turns_used": 3.09,
+      "avg_wall_seconds": 28.15,
+      "avg_total_tokens": 5484.8
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "opt": "O3",
+      "samples": 35,
+      "turn1_recom_pct": 54.29,
+      "turn1_reexe_pct": 31.43,
+      "final_recom_pct": 68.57,
+      "final_reexe_pct": 37.14,
+      "gain_recom_pct": 14.29,
+      "gain_reexe_pct": 5.71,
+      "avg_turns_used": 3.23,
+      "avg_wall_seconds": 30.74,
+      "avg_total_tokens": 6974.3
+    }
+  ],
+  "turn_curves": [
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "turn": 1,
+      "cumulative_recom_pct": 46.67,
+      "cumulative_reexe_pct": 30.95
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "turn": 1,
+      "cumulative_recom_pct": 28.57,
+      "cumulative_reexe_pct": 18.57
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "turn": 1,
+      "cumulative_recom_pct": 55.71,
+      "cumulative_reexe_pct": 37.14
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "turn": 1,
+      "cumulative_recom_pct": 46.67,
+      "cumulative_reexe_pct": 30.95
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "turn": 1,
+      "cumulative_recom_pct": 28.57,
+      "cumulative_reexe_pct": 18.57
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "turn": 1,
+      "cumulative_recom_pct": 55.71,
+      "cumulative_reexe_pct": 37.14
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "turn": 2,
+      "cumulative_recom_pct": 53.81,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "turn": 2,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "turn": 2,
+      "cumulative_recom_pct": 65.71,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "turn": 3,
+      "cumulative_recom_pct": 56.19,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "turn": 3,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "turn": 3,
+      "cumulative_recom_pct": 69.29,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "turn": 1,
+      "cumulative_recom_pct": 46.67,
+      "cumulative_reexe_pct": 30.95
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "turn": 1,
+      "cumulative_recom_pct": 28.57,
+      "cumulative_reexe_pct": 18.57
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "turn": 1,
+      "cumulative_recom_pct": 55.71,
+      "cumulative_reexe_pct": 37.14
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "turn": 2,
+      "cumulative_recom_pct": 53.81,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "turn": 2,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "turn": 2,
+      "cumulative_recom_pct": 65.71,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "turn": 3,
+      "cumulative_recom_pct": 56.19,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "turn": 3,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "turn": 3,
+      "cumulative_recom_pct": 69.29,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "turn": 4,
+      "cumulative_recom_pct": 56.19,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "turn": 4,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "turn": 4,
+      "cumulative_recom_pct": 69.29,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "turn": 1,
+      "cumulative_recom_pct": 46.67,
+      "cumulative_reexe_pct": 30.95
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "turn": 1,
+      "cumulative_recom_pct": 28.57,
+      "cumulative_reexe_pct": 18.57
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "turn": 1,
+      "cumulative_recom_pct": 55.71,
+      "cumulative_reexe_pct": 37.14
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "turn": 2,
+      "cumulative_recom_pct": 53.81,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "turn": 2,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "turn": 2,
+      "cumulative_recom_pct": 65.71,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "turn": 3,
+      "cumulative_recom_pct": 56.19,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "turn": 3,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "turn": 3,
+      "cumulative_recom_pct": 69.29,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "turn": 4,
+      "cumulative_recom_pct": 56.19,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "turn": 4,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "turn": 4,
+      "cumulative_recom_pct": 69.29,
+      "cumulative_reexe_pct": 44.29
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "turn": 5,
+      "cumulative_recom_pct": 56.19,
+      "cumulative_reexe_pct": 36.67
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "turn": 5,
+      "cumulative_recom_pct": 30.0,
+      "cumulative_reexe_pct": 21.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "turn": 5,
+      "cumulative_recom_pct": 69.29,
+      "cumulative_reexe_pct": 44.29
+    }
+  ],
+  "failure_taxonomy": [
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "final_stage": "compile_error",
+      "count": 100,
+      "pct": 47.62
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "final_stage": "excessive_length",
+      "count": 11,
+      "pct": 5.24
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "final_stage": "io_mismatch",
+      "count": 25,
+      "pct": 11.9
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "final_stage": "passed",
+      "count": 65,
+      "pct": 30.95
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "final_stage": "runtime_error",
+      "count": 8,
+      "pct": 3.81
+    },
+    {
+      "turn_limit": 1,
+      "bench": "ALL",
+      "final_stage": "server_error",
+      "count": 1,
+      "pct": 0.48
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "final_stage": "compile_error",
+      "count": 50,
+      "pct": 71.43
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "final_stage": "io_mismatch",
+      "count": 7,
+      "pct": 10.0
+    },
+    {
+      "turn_limit": 1,
+      "bench": "exebench",
+      "final_stage": "passed",
+      "count": 13,
+      "pct": 18.57
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "final_stage": "compile_error",
+      "count": 50,
+      "pct": 35.71
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "final_stage": "excessive_length",
+      "count": 11,
+      "pct": 7.86
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "final_stage": "io_mismatch",
+      "count": 18,
+      "pct": 12.86
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "final_stage": "passed",
+      "count": 52,
+      "pct": 37.14
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "final_stage": "runtime_error",
+      "count": 8,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 1,
+      "bench": "humaneval",
+      "final_stage": "server_error",
+      "count": 1,
+      "pct": 0.71
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "final_stage": "compile_error",
+      "count": 81,
+      "pct": 38.57
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "final_stage": "excessive_length",
+      "count": 3,
+      "pct": 1.43
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "final_stage": "io_mismatch",
+      "count": 26,
+      "pct": 12.38
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "final_stage": "passed",
+      "count": 77,
+      "pct": 36.67
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "final_stage": "runtime_error",
+      "count": 11,
+      "pct": 5.24
+    },
+    {
+      "turn_limit": 3,
+      "bench": "ALL",
+      "final_stage": "server_error",
+      "count": 12,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "final_stage": "compile_error",
+      "count": 49,
+      "pct": 70.0
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "final_stage": "io_mismatch",
+      "count": 5,
+      "pct": 7.14
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "final_stage": "passed",
+      "count": 15,
+      "pct": 21.43
+    },
+    {
+      "turn_limit": 3,
+      "bench": "exebench",
+      "final_stage": "runtime_error",
+      "count": 1,
+      "pct": 1.43
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "final_stage": "compile_error",
+      "count": 32,
+      "pct": 22.86
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "final_stage": "excessive_length",
+      "count": 3,
+      "pct": 2.14
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "final_stage": "io_mismatch",
+      "count": 21,
+      "pct": 15.0
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "final_stage": "passed",
+      "count": 62,
+      "pct": 44.29
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "final_stage": "runtime_error",
+      "count": 10,
+      "pct": 7.14
+    },
+    {
+      "turn_limit": 3,
+      "bench": "humaneval",
+      "final_stage": "server_error",
+      "count": 12,
+      "pct": 8.57
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "final_stage": "compile_error",
+      "count": 79,
+      "pct": 37.62
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "final_stage": "excessive_length",
+      "count": 5,
+      "pct": 2.38
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "final_stage": "io_mismatch",
+      "count": 25,
+      "pct": 11.9
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "final_stage": "passed",
+      "count": 77,
+      "pct": 36.67
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "final_stage": "runtime_error",
+      "count": 12,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 4,
+      "bench": "ALL",
+      "final_stage": "server_error",
+      "count": 12,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "final_stage": "compile_error",
+      "count": 48,
+      "pct": 68.57
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "final_stage": "excessive_length",
+      "count": 2,
+      "pct": 2.86
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "final_stage": "io_mismatch",
+      "count": 4,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "final_stage": "passed",
+      "count": 15,
+      "pct": 21.43
+    },
+    {
+      "turn_limit": 4,
+      "bench": "exebench",
+      "final_stage": "runtime_error",
+      "count": 1,
+      "pct": 1.43
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "final_stage": "compile_error",
+      "count": 31,
+      "pct": 22.14
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "final_stage": "excessive_length",
+      "count": 3,
+      "pct": 2.14
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "final_stage": "io_mismatch",
+      "count": 21,
+      "pct": 15.0
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "final_stage": "passed",
+      "count": 62,
+      "pct": 44.29
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "final_stage": "runtime_error",
+      "count": 11,
+      "pct": 7.86
+    },
+    {
+      "turn_limit": 4,
+      "bench": "humaneval",
+      "final_stage": "server_error",
+      "count": 12,
+      "pct": 8.57
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "final_stage": "compile_error",
+      "count": 79,
+      "pct": 37.62
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "final_stage": "excessive_length",
+      "count": 4,
+      "pct": 1.9
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "final_stage": "io_mismatch",
+      "count": 26,
+      "pct": 12.38
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "final_stage": "passed",
+      "count": 77,
+      "pct": 36.67
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "final_stage": "runtime_error",
+      "count": 12,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 5,
+      "bench": "ALL",
+      "final_stage": "server_error",
+      "count": 12,
+      "pct": 5.71
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "final_stage": "compile_error",
+      "count": 48,
+      "pct": 68.57
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "final_stage": "excessive_length",
+      "count": 1,
+      "pct": 1.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "final_stage": "io_mismatch",
+      "count": 5,
+      "pct": 7.14
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "final_stage": "passed",
+      "count": 15,
+      "pct": 21.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "exebench",
+      "final_stage": "runtime_error",
+      "count": 1,
+      "pct": 1.43
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "final_stage": "compile_error",
+      "count": 31,
+      "pct": 22.14
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "final_stage": "excessive_length",
+      "count": 3,
+      "pct": 2.14
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "final_stage": "io_mismatch",
+      "count": 21,
+      "pct": 15.0
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "final_stage": "passed",
+      "count": 62,
+      "pct": 44.29
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "final_stage": "runtime_error",
+      "count": 11,
+      "pct": 7.86
+    },
+    {
+      "turn_limit": 5,
+      "bench": "humaneval",
+      "final_stage": "server_error",
+      "count": 12,
+      "pct": 8.57
+    }
+  ],
+  "stuck_samples": [
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:656:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:672:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:676:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:684:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:704:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:720:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:724:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:732:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:736:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:744:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:752:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:760:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:776:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:792:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:796:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:657:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:669:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:673:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:677:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:697:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:717:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:721:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:725:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:733:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:737:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:745:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:753:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:757:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:761:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:765:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:773:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:777:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:781:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:785:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:789:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:793:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:658:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:674:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:678:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:698:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:718:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:722:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:726:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:734:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:738:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:746:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:750:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:754:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:766:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:770:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:774:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:778:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:782:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:786:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:790:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:794:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:659:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:675:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:691:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:699:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:703:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:719:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:723:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:727:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:735:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:739:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:743:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:747:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:751:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:755:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:771:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:775:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:779:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:783:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:787:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:791:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "humaneval:795:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:2:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:24:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:28:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:36:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:38:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:44:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:42:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:48:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:62:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:64:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:70:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:88:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:96:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:110:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:114:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:132:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:134:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:136:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:140:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:144:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:150:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:152:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:154:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:160:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:176:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:178:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:3:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:23:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:25:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:29:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:37:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:39:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:45:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:43:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:47:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:49:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:63:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:65:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:71:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:97:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:111:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:115:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:131:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:133:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:137:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:139:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:141:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:145:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:151:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:153:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:155:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:161:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:163:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:177:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 3,
+      "uid": "exebench:179:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:656:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:672:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:676:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:684:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:704:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:720:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:724:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:732:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:736:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:744:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:752:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:760:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:776:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:792:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:796:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:657:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:669:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:673:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:677:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:697:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:717:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:721:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:725:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:733:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:737:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:745:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:753:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:757:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:761:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:765:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:773:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:777:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:781:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:785:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:789:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:793:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:658:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:674:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:678:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:698:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:718:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:722:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:726:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:734:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:738:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:746:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:750:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:754:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:766:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:770:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:774:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:778:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:782:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:786:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:790:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:794:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:659:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:675:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error,io_mismatch",
+      "repeated_compile_error": true,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:691:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:699:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:703:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:719:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length,runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:723:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:727:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:735:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:739:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error,io_mismatch",
+      "repeated_compile_error": true,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:743:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:747:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:751:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:755:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:771:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:775:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:779:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:783:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:787:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:791:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "humaneval:795:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:2:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:24:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:28:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:36:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:38:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:44:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:42:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:48:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:62:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:64:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:70:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:88:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:96:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:110:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:114:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:132:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:134:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:136:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:140:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:144:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:150:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:152:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:154:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:160:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:176:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:178:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:3:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:23:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "excessive_length,io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:25:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:29:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:37:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:39:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:45:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:43:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:47:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:49:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:63:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:65:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:71:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:97:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:111:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:115:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:131:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:133:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:137:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:139:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:141:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:145:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:151:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:153:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:155:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:161:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:163:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "excessive_length",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:177:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 4,
+      "uid": "exebench:179:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 4
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:656:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:672:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:676:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:684:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:704:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:720:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:724:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:732:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:736:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:744:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:752:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:760:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:776:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:792:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:796:O0",
+      "bench": "humaneval",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:657:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:669:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:673:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:677:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:697:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:717:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:721:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:725:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:733:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:737:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:745:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:753:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:757:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:761:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:765:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:773:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:777:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:781:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:785:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:789:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:793:O1",
+      "bench": "humaneval",
+      "opt": "O1",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:658:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": false,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:674:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:678:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:698:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:718:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:722:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:726:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:734:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:738:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:746:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:750:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:754:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:766:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:770:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:774:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:778:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:782:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:786:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:790:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:794:O2",
+      "bench": "humaneval",
+      "opt": "O2",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:659:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:675:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error,io_mismatch",
+      "repeated_compile_error": true,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:691:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:699:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:703:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:719:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length,runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "excessive_length",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:723:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:727:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:735:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:739:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error,io_mismatch",
+      "repeated_compile_error": true,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:743:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:747:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:751:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:755:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:771:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:775:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:779:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:783:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "excessive_length",
+      "repeated_compile_error": false,
+      "final_stage": "server_error",
+      "turns": 3
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:787:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:791:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "humaneval:795:O3",
+      "bench": "humaneval",
+      "opt": "O3",
+      "repeated_stages": "compile_error,runtime_error",
+      "repeated_compile_error": true,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:2:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:24:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:28:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:36:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:38:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:44:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:42:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:48:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:62:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:64:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:70:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:88:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:96:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:110:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:114:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:132:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:134:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:136:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:140:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:144:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:150:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:152:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:154:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:160:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:176:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:178:angha_gcc_x86_O0",
+      "bench": "exebench",
+      "opt": "O0",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:3:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:23:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "excessive_length,io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:25:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:29:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:37:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:39:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "runtime_error",
+      "repeated_compile_error": false,
+      "final_stage": "runtime_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:45:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:43:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:47:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:49:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:63:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:65:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:71:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:97:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:111:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "io_mismatch",
+      "repeated_compile_error": false,
+      "final_stage": "io_mismatch",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:115:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:131:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:133:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:137:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:139:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:141:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:145:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:151:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:153:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:155:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:161:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:163:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error,excessive_length",
+      "repeated_compile_error": true,
+      "final_stage": "excessive_length",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:177:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    },
+    {
+      "turn_limit": 5,
+      "uid": "exebench:179:angha_gcc_x86_O3",
+      "bench": "exebench",
+      "opt": "O3",
+      "repeated_stages": "compile_error",
+      "repeated_compile_error": true,
+      "final_stage": "compile_error",
+      "turns": 5
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+turn1_error_stage,count_at_turn1,fixed_by_turn2_pct,fixed_by_turn3_pct,fixed_by_turn5_pct,unrecovered_count
+compile_error,93,15.05,16.13,16.13,78
+excessive_length,17,0.0,0.0,0.0,17
+io_mismatch,24,4.17,4.17,4.17,23
+runtime_error,8,0.0,0.0,0.0,8
+server_error,1,0.0,0.0,0.0,1

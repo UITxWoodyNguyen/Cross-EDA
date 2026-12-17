@@ -1,0 +1,6 @@
+opt,compile_error,excessive_length,io_mismatch,runtime_error,server_error,All
+O0,31,3,4,5,0,43
+O1,7,3,6,0,0,16
+O2,6,3,7,2,0,18
+O3,32,6,7,4,1,50
+All,76,15,24,11,1,127
