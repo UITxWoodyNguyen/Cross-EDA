@@ -14,7 +14,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
 
-from .code_sanitizer import detect_silent_patch_or_guard, sanitize_c_code
+from .code_sanitizer import detect_silent_patch_or_guard, restore_compact_c_spacing, sanitize_c_code
 
 # Exact published reference values from BinDeObfBench paper summary (for 05b & 07 gap tables)
 PAPER_BENCHMARKS: Dict[str, Any] = {
@@ -567,15 +567,31 @@ def generate_type_stubs(code: str, gcc_stderr: str) -> str:
     return "\n".join(stubs) + "\n" + code
 
 
+def _filter_func_dep(func_dep: str) -> str:
+    """Drop stray single-line .c/.h path annotations while preserving real helper code."""
+    dep = (func_dep or "").strip()
+    if not dep:
+        return ""
+    if "\n" not in dep and (dep.endswith((".c", ".h")) or (dep.startswith("/") and "{" not in dep)):
+        return ""
+    return dep
+
+
 def compile_and_classify_c(
     code: str,
     target_func_name: Optional[str] = None,
     use_type_stubs: bool = False,
     gcc_bin: str = "gcc",
     timeout: int = 10,
+    func_dep: str = "",
+    apply_compact_spacer: bool = True,
 ) -> Dict[str, Any]:
     """Compile sanitized C snippet cleanly to an object file and return diagnostics."""
-    sanitized = sanitize_c_code(code, target_func_name=target_func_name)
+    sanitized = sanitize_c_code(
+        code,
+        target_func_name=target_func_name,
+        apply_compact_spacer=apply_compact_spacer,
+    )
     if not sanitized:
         return {
             "comp_ok": False,
@@ -585,10 +601,13 @@ def compile_and_classify_c(
             "sanitized_code": "",
         }
 
+    dep_clean = _filter_func_dep(func_dep)
+    dep_block = (dep_clean + "\n") if dep_clean else ""
+
     with tempfile.TemporaryDirectory() as td:
         src_path = os.path.join(td, "cand.c")
         obj_path = os.path.join(td, "cand.o")
-        full_src = STD_HEADERS + "\n" + sanitized
+        full_src = STD_HEADERS + "\n" + dep_block + sanitized
         with open(src_path, "w", encoding="utf-8") as f:
             f.write(full_src)
 
@@ -618,7 +637,7 @@ def compile_and_classify_c(
         comp_stub_ok = False
 
         if use_type_stubs:
-            stubbed = STD_HEADERS + "\n" + generate_type_stubs(sanitized, err_msg)
+            stubbed = STD_HEADERS + "\n" + dep_block + generate_type_stubs(sanitized, err_msg)
             stub_src = os.path.join(td, "cand_stub.c")
             with open(stub_src, "w", encoding="utf-8") as f:
                 f.write(stubbed)
@@ -648,13 +667,20 @@ def check_execution_equivalence(
     probe_inputs: Optional[List[str]] = None,
     gcc_bin: str = "gcc",
     timeout: int = 5,
+    test_code: str = "",
+    func_dep: str = "",
+    target_func_name: Optional[str] = None,
+    apply_compact_spacer: bool = True,
 ) -> Dict[str, Any]:
-    """Compare standalone compilable programs on probe stdin inputs to detect Measurement Paradox.
+    """Compare standalone compilable programs or assert-harness functions to detect Measurement Paradox.
 
-    Returns build status, output-match rate, semantic divergence flag, and crash-absence flag
-    (when reference fails/traps on a probe while candidate silently passes with added guards).
+    Supports two modes:
+      1. Unit-test assert harness mode when ``test_code`` is provided (e.g. expanded HumanEval-C).
+      2. Standalone ``main()`` stdin probe mode (for Zenodo CodeNet samples).
     """
-    if not (ref_source_code or "").strip() or "main" not in (ref_source_code or ""):
+    has_unit_test = bool((test_code or "").strip())
+    has_main = bool((ref_source_code or "").strip()) and ("main" in (ref_source_code or ""))
+    if not has_unit_test and not has_main:
         return {
             "testable": False,
             "ref_built": False,
@@ -662,12 +688,121 @@ def check_execution_equivalence(
             "matched": None,
             "divergent": None,
             "crash_absence": False,
+            "exec_err_type": "not_testable",
             "silent_guard_info": detect_silent_patch_or_guard(ref_source_code, cand_code),
         }
 
-    probes = probe_inputs or ["0\n", "1\n", "5\n1 2 3 4 5\n", "-1\n", "10 20\n"]
-    cand_clean = sanitize_c_code(cand_code)
+    dep_clean = _filter_func_dep(func_dep)
+    dep_block = (dep_clean + "\n") if dep_clean else ""
+    cand_clean = sanitize_c_code(
+        cand_code,
+        target_func_name=target_func_name if has_unit_test else None,
+        apply_compact_spacer=apply_compact_spacer,
+    )
+    silent_info = detect_silent_patch_or_guard(ref_source_code, cand_clean)
 
+    if has_unit_test:
+        if not cand_clean:
+            return {
+                "testable": True,
+                "ref_built": False,
+                "cand_built": False,
+                "matched": False,
+                "divergent": False,
+                "crash_absence": False,
+                "exec_err_type": "syntax_error",
+                "silent_guard_info": silent_info,
+            }
+        with tempfile.TemporaryDirectory() as td:
+            cand_c = os.path.join(td, "cand_test.c")
+            cand_bin = os.path.join(td, "cand_test.out")
+            cand_full = f"{STD_HEADERS}\n{dep_block}{cand_clean}\n\n{test_code}\n"
+            with open(cand_c, "w", encoding="utf-8") as f:
+                f.write(cand_full)
+
+            c_comp = subprocess.run([gcc_bin, cand_c, "-o", cand_bin, "-lm"] + GCC_COMPAT_FLAGS, capture_output=True, text=True, timeout=15)
+            cand_built = c_comp.returncode == 0
+
+            ref_built = True
+            ref_crashed = False
+            if (ref_source_code or "").strip():
+                ref_c = os.path.join(td, "ref_test.c")
+                ref_bin = os.path.join(td, "ref_test.out")
+                with open(ref_c, "w", encoding="utf-8") as f:
+                    f.write(f"{STD_HEADERS}\n{dep_block}{ref_source_code}\n\n{test_code}\n")
+                r_comp = subprocess.run([gcc_bin, ref_c, "-o", ref_bin, "-lm"] + GCC_COMPAT_FLAGS, capture_output=True, text=True, timeout=15)
+                ref_built = r_comp.returncode == 0
+                if ref_built:
+                    try:
+                        r_run = subprocess.run([ref_bin], capture_output=True, text=True, timeout=timeout)
+                        ref_crashed = r_run.returncode < 0
+                    except subprocess.TimeoutExpired:
+                        ref_crashed = True
+
+            if not cand_built:
+                return {
+                    "testable": True,
+                    "ref_built": ref_built,
+                    "cand_built": False,
+                    "matched": False if ref_built else None,
+                    "divergent": False,
+                    "crash_absence": False,
+                    "exec_err_type": classify_gcc_error(c_comp.stderr),
+                    "silent_guard_info": silent_info,
+                    "cand_err": (c_comp.stderr or "")[:600],
+                }
+
+            import signal as _sig
+
+            try:
+                c_run = subprocess.run([cand_bin], capture_output=True, text=True, timeout=timeout)
+                if c_run.returncode == 0:
+                    matched = not ref_crashed
+                    crash_absence = bool(ref_crashed or (not matched and silent_info["has_silent_guard"]))
+                    return {
+                        "testable": True,
+                        "ref_built": ref_built,
+                        "cand_built": True,
+                        "matched": matched,
+                        "match_ratio": 1.0 if matched else 0.0,
+                        "divergent": not matched,
+                        "ref_crashed": ref_crashed,
+                        "crash_absence": crash_absence,
+                        "exec_err_type": "none",
+                        "silent_guard_info": silent_info,
+                    }
+                if c_run.returncode < 0:
+                    s = -c_run.returncode
+                    et = "segfault_error" if s == _sig.SIGSEGV else ("assertion_or_abort_error" if s == _sig.SIGABRT else "runtime_signal_error")
+                else:
+                    et = "semantic_logic_error"
+                return {
+                    "testable": True,
+                    "ref_built": ref_built,
+                    "cand_built": True,
+                    "matched": False,
+                    "match_ratio": 0.0,
+                    "divergent": True,
+                    "ref_crashed": ref_crashed,
+                    "crash_absence": bool(silent_info["has_silent_guard"]),
+                    "exec_err_type": et,
+                    "silent_guard_info": silent_info,
+                }
+            except subprocess.TimeoutExpired:
+                return {
+                    "testable": True,
+                    "ref_built": ref_built,
+                    "cand_built": True,
+                    "matched": False,
+                    "match_ratio": 0.0,
+                    "divergent": True,
+                    "ref_crashed": ref_crashed,
+                    "crash_absence": False,
+                    "exec_err_type": "infinite_loop_timeout",
+                    "silent_guard_info": silent_info,
+                }
+
+    probes = probe_inputs or ["0\n", "1\n", "5\n1 2 3 4 5\n", "-1\n", "10 20\n"]
     with tempfile.TemporaryDirectory() as td:
         ref_c = os.path.join(td, "ref.c")
         ref_bin = os.path.join(td, "ref.out")
@@ -675,16 +810,15 @@ def check_execution_equivalence(
         cand_bin = os.path.join(td, "cand.out")
 
         with open(ref_c, "w", encoding="utf-8") as f:
-            f.write(STD_HEADERS + "\n" + ref_source_code)
+            f.write(STD_HEADERS + "\n" + dep_block + ref_source_code)
         with open(cand_c, "w", encoding="utf-8") as f:
-            f.write(STD_HEADERS + "\n" + cand_clean)
+            f.write(STD_HEADERS + "\n" + dep_block + cand_clean)
 
         r_comp = subprocess.run([gcc_bin, ref_c, "-o", ref_bin, "-lm"] + GCC_COMPAT_FLAGS, capture_output=True, text=True, timeout=15)
         c_comp = subprocess.run([gcc_bin, cand_c, "-o", cand_bin, "-lm"] + GCC_COMPAT_FLAGS, capture_output=True, text=True, timeout=15)
 
         ref_built = r_comp.returncode == 0
         cand_built = c_comp.returncode == 0
-        silent_info = detect_silent_patch_or_guard(ref_source_code, cand_clean)
 
         if not (ref_built and cand_built):
             return {
@@ -694,6 +828,7 @@ def check_execution_equivalence(
                 "matched": False if ref_built else None,
                 "divergent": False,
                 "crash_absence": bool(cand_built and silent_info["has_silent_guard"]),
+                "exec_err_type": classify_gcc_error(c_comp.stderr) if not cand_built else "ref_compile_error",
                 "silent_guard_info": silent_info,
                 "cand_err": (c_comp.stderr or "")[:600],
             }
@@ -729,5 +864,6 @@ def check_execution_equivalence(
             "divergent": not all_matched,
             "ref_crashed": ref_crashed,
             "crash_absence": crash_absence,
+            "exec_err_type": "none" if all_matched else "semantic_logic_error",
             "silent_guard_info": silent_info,
         }
