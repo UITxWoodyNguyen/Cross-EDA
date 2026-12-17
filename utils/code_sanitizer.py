@@ -58,12 +58,16 @@ _SAFE_PREFIX_PATTERN = re.compile(
 )
 
 _COMPOUND_CTYPES = [
+    ("staticvolatileint", "static volatile int"),
     ("unsignedlonglong", "unsigned long long"),
     ("unsignedshort", "unsigned short"),
     ("unsignedlong", "unsigned long"),
     ("unsignedchar", "unsigned char"),
     ("unsignedint", "unsigned int"),
+    ("volatilelong", "volatile long"),
+    ("volatileint", "volatile int"),
     ("intlonglong", "long long"),
+    ("staticint", "static int"),
     ("longlong", "long long"),
     ("constchar", "const char"),
     ("constvoid", "const void"),
@@ -83,6 +87,7 @@ _SINGLE_CTYPE_KWS = (
     "bool",
     "int",
     "unsigned",
+    "volatile",
     "const",
     "static",
 )
@@ -121,18 +126,20 @@ def restore_compact_c_spacing(code: str) -> str:
     text = re.sub(r"(?<![A-Za-z0-9_])return-(\d+)\b", r"return -\1", text)
     text = re.sub(r"\breturn\(", "return (", text)
     text = re.sub(
-        r"(?<![A-Za-z0-9_])return([A-Za-z_][A-Za-z0-9_]*)\s*;",
+        r"(?<![A-Za-z0-9_])return([A-Za-z][A-Za-z0-9_]*)(?=\s*[;+*/%&|^<>=!?(\[-])",
         lambda m: m.group(0)
         if _SAFE_PREFIX_PATTERN.match("return" + m.group(1))
-        else f"return {m.group(1)};",
+        else f"return {m.group(1)}",
         text,
     )
     text = re.sub(r"(?<![A-Za-z0-9_])goto([A-Za-z_][A-Za-z0-9_]*)\s*;", r"goto \1;", text)
     text = re.sub(r"(?<![A-Za-z0-9_])case((?:0x[0-9A-Fa-f]+|-?\d+))\s*:", r"case \1:", text)
 
-    # 3. Split single C type keywords glued to identifiers strictly at decl/param boundaries
+    # 3. Split single C type keywords glued to identifiers strictly at decl/param/qualifier boundaries
     for kw in _SINGLE_CTYPE_KWS:
-        pat = re.compile(rf"(^|[;{{}},(\n][ \t]*)({re.escape(kw)})([A-Za-z_][A-Za-z0-9_]*)")
+        pat = re.compile(
+            rf"(^|[;{{}},(\n][ \t]*|\b(?:static|const|volatile|unsigned|signed|register|extern)[ \t]+)({re.escape(kw)})([A-Za-z_][A-Za-z0-9_]*)"
+        )
 
         def _split_kw(m: re.Match, keyword: str = kw) -> str:
             full_tok = keyword + m.group(3)
@@ -286,20 +293,22 @@ def detect_degenerate_loop(code: str) -> Dict[str, Any]:
     }
 
 
-def detect_decompiler_artifacts(pcode: str) -> Dict[str, Any]:
-    """Audit IDA/Hex-Rays pseudocode for lifting failures and anti-decompilation artifacts.
+def detect_decompiler_artifacts(pcode: str, lifter_backend: str = "") -> Dict[str, Any]:
+    """Audit lifted pseudocode for decompiler failures and anti-decompilation artifacts.
 
-    Used to quantify Survivorship Bias (Task 6) and separate Decompiler Lifting failures
-    from LLM Reasoning failures (Task 7).
+    Strips synthetic Tigress annotation pragmas before checking ``__asm`` so
+    source-level C outputs are not misclassified as broken binary decompiles.
     """
     text = (pcode or "").strip()
     lines = [ln.strip() for ln in text.splitlines() if ln.strip() and not ln.strip().startswith("//")]
     loc = len(lines)
 
+    angr_failed = (lifter_backend == "angr_failed") or ("/* ANGR_DECOMPILE_FAILED */" in text)
     body_stub = bool(re.search(r"\{\s*;?\s*\}\s*$", text))
-    is_empty_or_stub = (loc <= 2) or body_stub
+    is_empty_or_stub = (loc <= 2) or body_stub or angr_failed
     has_jumpout = "JUMPOUT(" in text
-    has_inline_asm = ("__asm" in text) or ("MEMORY[" in text)
+    non_annot = re.sub(r'__asm__\s*(?:volatile\s*)?\(\s*"##_ANNOTATION_[^"]*"\s*:\s*\)\s*;?', "", text)
+    has_inline_asm = ("__asm" in non_annot) or ("MEMORY[" in non_annot)
     has_stack_failure = any(
         tok in text
         for tok in (
@@ -316,9 +325,12 @@ def detect_decompiler_artifacts(pcode: str) -> Dict[str, Any]:
     goto_count = len(re.findall(r"\bgoto\b", text))
     is_flattened_like = (switch_count >= 1 and goto_count >= 3) or (goto_count >= 6)
 
-    decompiler_broken_flag = bool(
-        is_empty_or_stub or has_jumpout or has_inline_asm or has_stack_failure
-    )
+    if lifter_backend in {"tigress_compiled", "synthetic_c_obf"}:
+        decompiler_broken_flag = False
+    else:
+        decompiler_broken_flag = bool(
+            is_empty_or_stub or has_jumpout or has_inline_asm or has_stack_failure
+        )
 
     return {
         "loc": loc,
