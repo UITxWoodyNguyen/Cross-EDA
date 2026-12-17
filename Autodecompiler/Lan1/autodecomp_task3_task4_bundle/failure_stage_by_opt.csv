@@ -1,6 +1,0 @@
-opt,compile_error,excessive_length,io_mismatch,runtime_error,server_error,All
-O0,33,1,4,2,1,41
-O1,10,0,6,3,2,21
-O2,7,1,5,3,4,20
-O3,29,2,11,4,5,51
-All,79,4,26,12,12,133

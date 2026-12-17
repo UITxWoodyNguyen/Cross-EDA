@@ -1,5 +1,0 @@
-turn_limit,bench,opt,samples,turn1_recom_pct,turn1_reexe_pct,final_recom_pct,final_reexe_pct,gain_recom_pct,gain_reexe_pct,avg_turns_used,avg_wall_seconds,avg_total_tokens
-1,ALL,ALL,210,46.67,30.95,46.67,30.95,0.0,0.0,1.0,6.92,896.2
-3,ALL,ALL,210,46.67,30.95,56.19,36.67,9.52,5.71,2.31,16.32,3066.6
-4,ALL,ALL,210,46.67,30.95,56.19,36.67,9.52,5.71,2.89,19.94,4081.9
-5,ALL,ALL,210,46.67,30.95,56.19,36.67,9.52,5.71,3.47,23.64,5093.2

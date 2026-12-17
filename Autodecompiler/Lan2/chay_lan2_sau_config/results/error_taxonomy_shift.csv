@@ -1,7 +1,0 @@
-stage,turn_1_count,turn_1_pct,turn_5_count,turn_5_pct
-compile_error,93,44.29,76,36.19
-excessive_length,17,8.1,15,7.14
-io_mismatch,24,11.43,24,11.43
-pass,67,31.9,83,39.52
-runtime_error,8,3.81,11,5.24
-server_error,1,0.48,1,0.48

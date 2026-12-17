@@ -1,7 +1,0 @@
-initial_stage,compile_error,excessive_length,io_mismatch,runtime_error,server_error,All
-compile_error,72,0,4,2,0,78
-excessive_length,2,15,0,0,0,17
-io_mismatch,2,0,20,1,0,23
-runtime_error,0,0,0,8,0,8
-server_error,0,0,0,0,1,1
-All,76,15,24,11,1,127
