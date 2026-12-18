@@ -1,0 +1,46 @@
+{
+  "total": 230,
+  "rescued_by_safe_spacer_p1": 3,
+  "rescued_by_safe_spacer_p2": 219,
+  "phase1_errors": {
+    "type_or_symbol_error": 8,
+    "none": 11,
+    "syntax_error": 1,
+    "other_compile_error": 210
+  },
+  "phase2_raw_errors": {
+    "type_or_symbol_error": 226,
+    "other_compile_error": 4
+  },
+  "phase2_errors": {
+    "other_compile_error": 5,
+    "type_or_symbol_error": 6,
+    "none": 219
+  },
+  "transition_stats_raw": {
+    "fixed_compile_by_phase2": 0,
+    "broken_compile_by_phase2": 8,
+    "both_ok": 0,
+    "both_fail": 222
+  },
+  "transition_stats": {
+    "fixed_compile_by_phase2": 209,
+    "broken_compile_by_phase2": 1,
+    "both_ok": 10,
+    "both_fail": 10
+  },
+  "exec_transition_stats": {
+    "fixed_exec_by_phase2": 0,
+    "broken_exec_by_phase2": 0,
+    "both_pass": 0,
+    "both_fail": 215
+  },
+  "broken_examples": [
+    {
+      "sample_id": "e8a10641e099ab05",
+      "obfuscation_type": "SUB",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmp134y2xkq/cand.c:50:390: error: expected identifier or \u2018(\u2019 before \u2018:\u2019 token\n   50 | unsigned int func1(unsigned int x){unsigned int y,z,r,s;y=x&0x55555555u;y=y+(y>>1);z=x&0xaaaaaaaau;z=z+(z>>1);z=y+z;y=z&0xccccccccu;y=y+(y>>2);z=z&0x33333333u;z=z+(z>>2);z=y+z;y=z&0xf0f0f0f0u;y=y+(y>>4);z=z&0x"
+    }
+  ]
+}

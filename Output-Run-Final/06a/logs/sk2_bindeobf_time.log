@@ -1,0 +1,2 @@
+Phase1 | model=LLM4Binary/sk2decompile-struct-6.7b | samples=230 | load_s=404.15 | inf_s=2661.70 | tps=123.27
+Phase2 | model=LLM4Binary/sk2decompile-ident-6.7b | samples=230 | load_s=380.55 | inf_s=5032.77 | tps=65.22
