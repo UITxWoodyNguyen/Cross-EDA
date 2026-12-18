@@ -1,7 +1,8 @@
 # Báo Cáo Thực Nghiệm BINDEOFBENCH-EDA — Lần Chạy 1 (Run 1)
 
 > **Dự án:** `Malw-Obf-LLM / BINDEOFBENCH` *(Pha 4 Tasks 6–7 & Pha 5 Task 8 theo [plan.md](file:///d:/UIT/Malw-Obf-LLM/BINDEOFBENCH/docs/plan.md))*  
-> **Đối tượng nghiên cứu:** Tập kiểm chuẩn giải làm rối mã nhị phân **BinDeObfBench** (*CodeNet + Malware + 6 kỹ thuật làm rối*), đối chứng chéo trên **SK²Decompile (6.7B 2-Phase)** và **AutoDecompiler-30B-Q4_K_M (Multi-Turn Pseudocode vs. Raw Assembly)** hướng tới kiến trúc **DR-DAR (*Decompiler-Resilient LLM-Driven Assembly Recovery*)**.  
+> **Đối tượng nghiên cứu:** Tập kiểm chuẩn giải làm rối mã nhị phân **BinDeObfBench** (*CodeNet + Malware + 6 kỹ thuật làm rối*), đối chứng chéo trên các framework sẵn có (**SK²Decompile 6.7B 2-Phase** và **AutoDecompiler-30B-Q4_K_M**).  
+> **Định vị thực nghiệm (Tiền DR-DAR):** Đây là vòng thử nghiệm các framework và mô hình có sẵn nhằm khảo sát điểm nghẽn và **tìm kiếm định hướng nghiên cứu cho DR-DAR** (*Decompiler-Resilient LLM-Driven Assembly Recovery*) — **chưa phải là triển khai hay đánh giá hệ thống DR-DAR**.  
 > **Nguồn dữ liệu Lần 1:** Toàn bộ tệp kết quả tải về tại `BINDEOFBENCH/Output-Run1/` (`05a`, `05b`, `06a`, `06b`, `07`).  
 > **Nguyên tắc học thuật:** Mọi số liệu, log thời gian và ví dụ mã trong báo cáo được trích xuất nguyên văn từ các tệp đầu ra quan sát được; những giới hạn về cỡ mẫu Zenodo và phương pháp được trình bày tường minh, không ngoại suy.
 
@@ -18,7 +19,7 @@
    - [4.3. Thực Nghiệm Chéo AutoDecompiler-30B Đa Lượt (`06b`)](#43-thực-nghiệm-chéo-autodecompiler-30b-đa-lượt-06b)
    - [4.4. Tổng Hợp 4 Trục, Phân Tích Lỗi & Case Studies (`07`)](#44-tổng-hợp-4-trục-phân-tích-lỗi--case-studies-07)
 5. [So Sánh Với Bài Báo Gốc (Gap Analysis)](#5-so-sánh-với-bài-báo-gốc-gap-analysis)
-6. [Đánh Giá Kết Quả, Hạn Chế & Định Hướng Lần 2 / DR-DAR](#6-đánh-giá-kết-quả-hạn-chế--định-hướng-lần-2--dr-dar)
+6. [Đánh Giá Kết Quả, Hạn Chế & Gợi Mở Định Hướng Nghiên Cứu (Tiền DR-DAR)](#6-đánh-giá-kết-quả-hạn-chế--gợi-mở-định-hướng-nghiên-cứu-tiền-dr-dar)
 
 ---
 
@@ -286,11 +287,11 @@ Từ [cross_exp_degradation.csv](file:///d:/UIT/Malw-Obf-LLM/BINDEOFBENCH/Output
 
 ---
 
-## 6. Đánh Giá Kết Quả, Hạn Chế & Định Hướng Lần 2 / DR-DAR
+## 6. Đánh Giá Kết Quả, Hạn Chế & Gợi Mở Định Hướng Nghiên Cứu (Tiền DR-DAR)
 
 ### 6.1. Đánh giá Kết quả Đạt được ở Lần 1
 - **Thành công về mặt kỹ thuật pipeline:** Toàn bộ 5 notebook (`05a` $\to$ `07`) đã vận hành trơn tru đầu-cuối trên Kaggle Cloud (`2× T4`) sau khi xử lý triệt để các sự cố `05b` VRAM OOM, `06a` vLLM `spawn`, `06b` CUDA 12/13 `llama-cpp-python` và gắn tự động `bindeobf-utils`.
-- **Thành công về phát hiện khoa học (làm nền cho DR-DAR):**
+- **Thành công về phát hiện khoa học (tạo dữ liệu khảo sát ban đầu để tìm kiếm định hướng cho DR-DAR):**
   1. Định lượng chính xác chi phí tính toán trên Kaggle (`AutoDecompiler-30B` tốn `~4.72 GPU-h/100 mẫu`, đắt gấp **~10×** so với `SK²Decompile`).
   2. Tái khẳng định **Nghịch lý Readability–Correctness** của `SK²Decompile`: Phase 2 phá hủy `100%` (`8/8`) mẫu biên dịch được của Phase 1 dưới tác động của mã làm rối.
   3. Chứng minh thực nghiệm sự bất lực của **Multi-turn GCC Feedback** khi gặp mã giả làm rối nặng (`0/22` ca được sửa thêm sau Turn 1, `68.18%` `stuck_loop`), đặc biệt sụp đổ `0%` khi gặp `BCF`/`FLA` — bác bỏ giả định rằng chỉ cần dùng mô hình 30B + compiler loop trên mã giả IDA là đủ vượt qua obfuscation.
@@ -305,8 +306,8 @@ Từ [cross_exp_degradation.csv](file:///d:/UIT/Malw-Obf-LLM/BINDEOFBENCH/Output
 | **3. Phase 2 `SK²Decompile` dính từ khóa không có `Ġ` (`0/22` build)** | Kiểm tra lại cấu hình prompt/tokenizer `sk2decompile-ident-6.7b` (đối chiếu cách gọi từ `SK2Decompile-EDA`), bổ sung bộ **AST-preserving C formatter / keyword-type spacer có kiểm chứng `tree-sitter`** chỉ chèn khoảng trắng sau kiểu chuẩn khi không chạm định danh, và giữ báo cáo tách riêng P1 IR vs. P2 | Cứu lại biên dịch cho những ca P1 đã đúng cấu trúc (`>= 36%`), đánh giá đúng đóng góp thật của P2 mà không làm hỏng từ khóa C |
 | **4. `AutoDecompiler-30B` lặp vô hạn (`edx_2..`, `x1..x385`) ở `Temp=0.0`** | Thêm `repeat_penalty=1.12` (trong `llm.create_completion`) + detector phát hiện vòng lặp khai báo quá 25 dòng liên tiếp để dừng sớm / ép tái sinh ở `temperature=0.2` ở Turn 2–3; nâng `MAX_TOKENS=2048` với hàm $>100$ LOC | Giảm tỷ lệ `stuck_loop` (`68.18%`), kiểm chứng công bằng liệu multi-turn GCC có cứu được lỗi kiểu đơn giản khi hết suy biến lặp |
 
-### 6.3. Đóng góp Trực tiếp cho Thiết kế Kiến trúc DR-DAR (Giai đoạn II)
-Kết quả Lần 1 củng cố trực tiếp thiết kế **3 phân hệ tiền xử lý Raw Assembly của DR-DAR**:
-1. **Boundary Normalizer & Anti-Bloat Lifting (thay cho IDA Pseudocode):** Vì `100%` mẫu chứa `BCF`/`FLA` trên `pseudocode` đánh sập `AutoDecompiler` (`0%` build) và làm `SK²Decompile` sụp về `0%` ở Phase 2, DR-DAR cần chuẩn hóa CFG và cắt bỏ nhánh bất biến mờ (Opaque/BCF) **trước khi** sinh mã C thay vì đẩy toàn bộ `255 LOC` phình to vào LLM.
-2. **Stack Frame & Pointer Alias Reconstructor:** Case Study 3 (`sub_4011B0`) và `cmp_str` (`sub_4011C0`) cho thấy chính phép trỏ chồng stack `*(&v8 - 4)` và địa chỉ hằng `0x404094` khiến cả LLM 6.7B lẫn 30B phát sinh `type_or_symbol_error` lặp vô hạn. Khôi phục khung stack rõ ràng sẽ triệt tiêu nguyên nhân chính gây `stuck_loop`.
-3. **Verified Neural Lifting sang LLVM IR (khắc phục Measurement Paradox):** Hai pha tách biệt của `SK²Decompile` chứng minh ý tưởng *Structure $\to$ Naming* có triển vọng giảm chi phí **~10×**, nhưng thiếu bước kiểm định tương đương thực thi sau Phase 2 và thiếu cơ chế chống phá vỡ cú pháp khiến tỷ lệ đúng tụt về `0%`. Đưa **LLVM IR verification + Paired Execution Check** vào vòng lặp DR-DAR là điều kiện tiên quyết để nâng `Matched Rate` thực sự thay vì tối ưu ảo `Build Rate`.
+### 6.3. Gợi Mở Định Hướng Nghiên Cứu Cho DR-DAR (Chưa Triển Khai)
+Thực nghiệm Lần 1 **chỉ là bước chạy thử nghiệm các framework sẵn có (`BinDeObfBench`, `SK²Decompile`, `AutoDecompiler-30B`), chưa phải là hệ thống DR-DAR**. Tuy nhiên, các điểm gãy thu được gợi mở 3 hướng nghiên cứu tiềm năng cần cân nhắc khi thiết kế DR-DAR ở giai đoạn sau:
+1. **Tiền xử lý chuẩn hóa ranh giới & lược nhiễu làm rối (thay cho phụ thuộc IDA Pseudocode thô):** Vì `100%` mẫu chứa `BCF`/`FLA` trên `pseudocode` đánh sập `AutoDecompiler` (`0%` build) và làm `SK²Decompile` sụp về `0%` ở Phase 2, một hướng đáng khảo sát cho DR-DAR là chuẩn hóa CFG và cắt bỏ nhánh bất biến mờ (Opaque/BCF) **trước khi** đưa vào LLM thay vì đẩy toàn bộ `255 LOC` phình to trực tiếp.
+2. **Khôi phục khung stack & bí danh con trỏ (Stack Frame & Pointer Alias Reconstruction):** Case Study 3 (`sub_4011B0`) và `cmp_str` (`sub_4011C0`) cho thấy phép trỏ chồng stack `*(&v8 - 4)` và địa chỉ hằng `0x404094` khiến cả LLM 6.7B lẫn 30B phát sinh `type_or_symbol_error` lặp vô hạn; đây là nút thắt tiềm năng cần xử lý ở tầng tiền xử lý trước suy luận LLM.
+3. **Kết hợp kiểm định tương đương thực thi / IR (khắc phục Measurement Paradox):** Hai pha tách biệt của `SK²Decompile` cho thấy ý tưởng *Structure $\to$ Naming* giảm chi phí khoảng **~10×**, nhưng thiếu bước kiểm định tương đương thực thi sau Phase 2 và cơ chế chống phá vỡ cú pháp khiến tỷ lệ đúng tụt về `0%`. Do đó, hướng kết hợp kiểm định IR và chạy đối chứng cặp thực thi là giả thuyết quan trọng cần thử nghiệm cho DR-DAR để nâng `Matched Rate` thực sự thay vì tối ưu ảo `Build Rate`.
