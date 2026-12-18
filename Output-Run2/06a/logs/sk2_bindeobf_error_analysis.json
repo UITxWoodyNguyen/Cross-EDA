@@ -1,0 +1,219 @@
+{
+  "total": 230,
+  "rescued_by_safe_spacer_p1": 3,
+  "rescued_by_safe_spacer_p2": 94,
+  "phase1_errors": {
+    "type_or_symbol_error": 60,
+    "none": 163,
+    "other_compile_error": 7
+  },
+  "phase2_raw_errors": {
+    "type_or_symbol_error": 210,
+    "other_compile_error": 20
+  },
+  "phase2_errors": {
+    "type_or_symbol_error": 72,
+    "none": 94,
+    "other_compile_error": 64
+  },
+  "transition_stats_raw": {
+    "fixed_compile_by_phase2": 0,
+    "broken_compile_by_phase2": 160,
+    "both_ok": 0,
+    "both_fail": 70
+  },
+  "transition_stats": {
+    "fixed_compile_by_phase2": 1,
+    "broken_compile_by_phase2": 70,
+    "both_ok": 93,
+    "both_fail": 66
+  },
+  "exec_transition_stats": {
+    "fixed_exec_by_phase2": 0,
+    "broken_exec_by_phase2": 40,
+    "both_pass": 28,
+    "both_fail": 147
+  },
+  "broken_examples": [
+    {
+      "sample_id": "e8a10641e099ab05",
+      "obfuscation_type": "SUB",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmp1yzdyaa9/cand.c:50:390: error: expected identifier or \u2018(\u2019 before \u2018:\u2019 token\n   50 | unsigned int func1(unsigned int x){unsigned int y,z,r,s;y=x&0x55555555u;y=y+(y>>1);z=x&0xaaaaaaaau;z=z+(z>>1);z=y+z;y=z&0xccccccccu;y=y+(y>>2);z=z&0x33333333u;z=z+(z>>2);z=y+z;y=z&0xf0f0f0f0u;y=y+(y>>4);z=z&0x"
+    },
+    {
+      "sample_id": "e45a420e74a873b5",
+      "obfuscation_type": "ImmMove",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpw5ldnjko/cand.c: In function \u2018func1\u2019:\n/tmp/tmpw5ldnjko/cand.c:50:113: error: \u2018arr\u2019 undeclared (first use in this function); did you mean \u2018arr2\u2019?\n   50 | int func1(int arg1,int arg2,int arg3,int arg4,int arg5){static intarr[]={1,2,3,4,5};int arr2[2];arr2[1]=0;func2(arr,arr2);func2(arr,&arg5);"
+    },
+    {
+      "sample_id": "c702e0fb31b85100",
+      "obfuscation_type": "FLA_MBA_Opaque",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmp5u8a6jk2/cand.c: In function \u2018func0\u2019:\n/tmp/tmp5u8a6jk2/cand.c:51:58: error: \u2018n\u2019 redeclared as different kind of symbol\n   51 | int func0(int*a,int n){int i;int j;int k;int l;int m;int n;int o;int p;int q;int r;int s;int t;int u;int v;int w;int x;int y;int z;int aa;int ab;int ac;int ad;int ae"
+    },
+    {
+      "sample_id": "eb6f868e85b963dc",
+      "obfuscation_type": "FLA_MBA_Opaque",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmpl4ap3a5k/cand.c: In function \u2018func0\u2019:\n/tmp/tmpl4ap3a5k/cand.c:51:58: error: \u2018n\u2019 redeclared as different kind of symbol\n   51 | int func0(int*a,int n){int i;int j;int k;int l;int m;int n;int o;int p;int q;int r;int s;int t;int u;int v;int w;int x;int y;int z;int aa;int ab;int ac;int ad;int ae"
+    },
+    {
+      "sample_id": "328df56a48c7051f",
+      "obfuscation_type": "FLA_MBA_Opaque",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmpxlokgvmf/cand.c: In function \u2018func0\u2019:\n/tmp/tmpxlokgvmf/cand.c:51:58: error: \u2018n\u2019 redeclared as different kind of symbol\n   51 | int func0(int*a,int n){int i;int j;int k;int l;int m;int n;int o;int p;int q;int r;int s;int t;int u;int v;int w;int x;int y;int z;int aa;int ab;int ac;int ad;int ae"
+    },
+    {
+      "sample_id": "28d85186ce172259",
+      "obfuscation_type": "FLA_MBA_Opaque",
+      "p2_err_type": "other_compile_error",
+      "p2_err_msg": "/tmp/tmpblh4r0t0/cand.c: In function \u2018func0\u2019:\n/tmp/tmpblh4r0t0/cand.c:51:58: error: \u2018n\u2019 redeclared as different kind of symbol\n   51 | int func0(int*a,int n){int i;int j;int k;int l;int m;int n;int o;int p;int q;int r;int s;int t;int u;int v;int w;int x;int y;int z;int aa;int ab;int ac;int ad;int ae"
+    },
+    {
+      "sample_id": "ff17992d77a26195",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp9zsobrv4/cand.c: In function \u2018func0\u2019:\n/tmp/tmp9zsobrv4/cand.c:52:95: error: \u2018__gcov_array_size\u2019 undeclared (first use in this function); did you mean \u2018int__gcov_array_size\u2019?\n   52 | int*func0(int*array,int size){static int__gcov_n_elements=7;static int__gcov_array_size=11;if(__gcov_array_siz"
+    },
+    {
+      "sample_id": "00cecf9fd7b04f9b",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpajedcr7i/cand.c: In function \u2018func0\u2019:\n/tmp/tmpajedcr7i/cand.c:53:68: error: \u2018b\u2019 undeclared (first use in this function)\n   53 | int func0(float*x,int n,float eps){static inta=7;static intb=11;if(b>=10&&(((a*(a-1))&1)!=0)){for(volatilei=0;i<(a-7);i++){b^=(i+3);}}int j,k;for(j=0;j<n;j++){for(k"
+    },
+    {
+      "sample_id": "8bf8adfd4849b546",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpc0kmm6we/cand.c: In function \u2018func0\u2019:\n/tmp/tmpc0kmm6we/cand.c:51:63: error: \u2018k\u2019 undeclared (first use in this function)\n   51 | void func0(int*a,int n,int*b){static intm=7;static intk=11;if(k>=10&&(((m*(m-1))&1)==1)){for(volatilei=0;i<(m-7);i++){k^=(i+3);}}int sum=0,prod=1;for(int i=0;i<n;i+"
+    },
+    {
+      "sample_id": "e86611ab55995e9b",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpwyrhwktz/cand.c: In function \u2018func0\u2019:\n/tmp/tmpwyrhwktz/cand.c:52:57: error: \u2018j\u2019 undeclared (first use in this function); did you mean \u2018jn\u2019?\n   52 | float func0(float arg0){static inti=7;static intj=11;if(j>=10&&(((i*(i-1))&1)==1)){for(volatileintk=0;k<(i-7);k++){j^=(k+3);}}returnarg0-(int)ar"
+    },
+    {
+      "sample_id": "aa6c42fe18e0c6e9",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpaoitdwcw/cand.c: In function \u2018func0\u2019:\n/tmp/tmpaoitdwcw/cand.c:52:81: error: \u2018local1\u2019 undeclared (first use in this function); did you mean \u2018intlocal1\u2019?\n   52 | float func0(float arr0[],int intarg1){static intlocal0=7;static intlocal1=11;if(local1>=10&&(((local0*(local0-1))&1)!=0)){for(volati"
+    },
+    {
+      "sample_id": "01217d0c69652937",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp50v9e0kz/cand.c: In function \u2018func0\u2019:\n/tmp/tmp50v9e0kz/cand.c:53:108: error: \u2018_seed2\u2019 undeclared (first use in this function); did you mean \u2018int_seed2\u2019?\n   53 | char**func0(char**files,int nfiles,const char*ext,int*nfiles_out){static int_seed=7;static int_seed2=11;if(_seed2>=10&&((_seed*(_se"
+    },
+    {
+      "sample_id": "1525619438516f43",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpwrltvt72/cand.c: In function \u2018func0\u2019:\n/tmp/tmpwrltvt72/cand.c:52:95: error: \u2018__gcov_array_size\u2019 undeclared (first use in this function); did you mean \u2018int__gcov_array_size\u2019?\n   52 | int*func0(int*array,int size){static int__gcov_n_elements=7;static int__gcov_array_size=11;if(__gcov_array_siz"
+    },
+    {
+      "sample_id": "1c073c2c16860fa3",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpc2ia1xep/cand.c: In function \u2018func0\u2019:\n/tmp/tmpc2ia1xep/cand.c:53:68: error: \u2018b\u2019 undeclared (first use in this function)\n   53 | int func0(float*x,int n,float eps){static inta=7;static intb=11;if(b>=10&&(((a*(a-1))&1)!=0)){for(volatilei=0;i<(a-7);i++){b^=(i+3);}}int j,k;for(j=0;j<n;j++){for(k"
+    },
+    {
+      "sample_id": "43fda0168f35c66a",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp5ipa82jg/cand.c: In function \u2018func0\u2019:\n/tmp/tmp5ipa82jg/cand.c:51:63: error: \u2018k\u2019 undeclared (first use in this function)\n   51 | void func0(int*a,int n,int*b){static intm=7;static intk=11;if(k>=10&&(((m*(m-1))&1)==1)){for(volatilei=0;i<(m-7);i++){k^=(i+3);}}int sum=0,prod=1;for(int i=0;i<n;i+"
+    },
+    {
+      "sample_id": "763791f28f6119f6",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp4y1b0v50/cand.c: In function \u2018func0\u2019:\n/tmp/tmp4y1b0v50/cand.c:52:57: error: \u2018j\u2019 undeclared (first use in this function); did you mean \u2018jn\u2019?\n   52 | float func0(float arg0){static inti=7;static intj=11;if(j>=10&&(((i*(i-1))&1)==1)){for(volatileintk=0;k<(i-7);k++){j^=(k+3);}}returnarg0-(int)ar"
+    },
+    {
+      "sample_id": "abab0dae9de77f40",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpbixvk0qy/cand.c: In function \u2018func0\u2019:\n/tmp/tmpbixvk0qy/cand.c:52:81: error: \u2018local1\u2019 undeclared (first use in this function); did you mean \u2018intlocal1\u2019?\n   52 | float func0(float arr0[],int intarg1){static intlocal0=7;static intlocal1=11;if(local1>=10&&(((local0*(local0-1))&1)!=0)){for(volati"
+    },
+    {
+      "sample_id": "4ece36047fdc9553",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpt39kcjzz/cand.c: In function \u2018func0\u2019:\n/tmp/tmpt39kcjzz/cand.c:53:108: error: \u2018_seed2\u2019 undeclared (first use in this function); did you mean \u2018int_seed2\u2019?\n   53 | char**func0(char**files,int nfiles,const char*ext,int*nfiles_out){static int_seed=7;static int_seed2=11;if(_seed2>=10&&((_seed*(_se"
+    },
+    {
+      "sample_id": "397931f4725a3a22",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpvs1zi7y4/cand.c: In function \u2018func0\u2019:\n/tmp/tmpvs1zi7y4/cand.c:52:95: error: \u2018__gcov_array_size\u2019 undeclared (first use in this function); did you mean \u2018int__gcov_array_size\u2019?\n   52 | int*func0(int*array,int size){static int__gcov_n_elements=7;static int__gcov_array_size=11;if(__gcov_array_siz"
+    },
+    {
+      "sample_id": "51131c281ca0e609",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmphsfd0iad/cand.c: In function \u2018func0\u2019:\n/tmp/tmphsfd0iad/cand.c:53:68: error: \u2018b\u2019 undeclared (first use in this function)\n   53 | int func0(float*x,int n,float eps){static inta=7;static intb=11;if(b>=10&&(((a*(a-1))&1)!=0)){for(volatilei=0;i<(a-7);i++){b^=(i+3);}}int j,k;for(j=0;j<n;j++){for(k"
+    },
+    {
+      "sample_id": "24088309d67d623b",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp4mgb5868/cand.c: In function \u2018func0\u2019:\n/tmp/tmp4mgb5868/cand.c:51:63: error: \u2018k\u2019 undeclared (first use in this function)\n   51 | void func0(int*a,int n,int*b){static intm=7;static intk=11;if(k>=10&&(((m*(m-1))&1)==1)){for(volatilei=0;i<(m-7);i++){k^=(i+3);}}int sum=0,prod=1;for(int i=0;i<n;i+"
+    },
+    {
+      "sample_id": "de6c38a8dba01717",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpb_1lg6i9/cand.c: In function \u2018func0\u2019:\n/tmp/tmpb_1lg6i9/cand.c:52:57: error: \u2018j\u2019 undeclared (first use in this function); did you mean \u2018jn\u2019?\n   52 | float func0(float arg0){static inti=7;static intj=11;if(j>=10&&(((i*(i-1))&1)==1)){for(volatileintk=0;k<(i-7);k++){j^=(k+3);}}returnarg0-(int)ar"
+    },
+    {
+      "sample_id": "076b334deaab95f3",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpqb44ngeu/cand.c: In function \u2018func0\u2019:\n/tmp/tmpqb44ngeu/cand.c:52:81: error: \u2018local1\u2019 undeclared (first use in this function); did you mean \u2018intlocal1\u2019?\n   52 | float func0(float arr0[],int intarg1){static intlocal0=7;static intlocal1=11;if(local1>=10&&(((local0*(local0-1))&1)!=0)){for(volati"
+    },
+    {
+      "sample_id": "840993d7cd170a0a",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpydl5rt81/cand.c: In function \u2018func0\u2019:\n/tmp/tmpydl5rt81/cand.c:53:108: error: \u2018_seed2\u2019 undeclared (first use in this function); did you mean \u2018int_seed2\u2019?\n   53 | char**func0(char**files,int nfiles,const char*ext,int*nfiles_out){static int_seed=7;static int_seed2=11;if(_seed2>=10&&((_seed*(_se"
+    },
+    {
+      "sample_id": "7f3b7df1a7501bbd",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpmp_57k0k/cand.c: In function \u2018func0\u2019:\n/tmp/tmpmp_57k0k/cand.c:52:95: error: \u2018__gcov_array_size\u2019 undeclared (first use in this function); did you mean \u2018int__gcov_array_size\u2019?\n   52 | int*func0(int*array,int size){static int__gcov_n_elements=7;static int__gcov_array_size=11;if(__gcov_array_siz"
+    },
+    {
+      "sample_id": "7089828dea5c51e8",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpahoj8iqs/cand.c: In function \u2018func0\u2019:\n/tmp/tmpahoj8iqs/cand.c:53:68: error: \u2018b\u2019 undeclared (first use in this function)\n   53 | int func0(float*x,int n,float eps){static inta=7;static intb=11;if(b>=10&&(((a*(a-1))&1)!=0)){for(volatilei=0;i<(a-7);i++){b^=(i+3);}}int j,k;for(j=0;j<n;j++){for(k"
+    },
+    {
+      "sample_id": "3bc862a0b8cef95c",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpsg23n81w/cand.c: In function \u2018func0\u2019:\n/tmp/tmpsg23n81w/cand.c:51:63: error: \u2018k\u2019 undeclared (first use in this function)\n   51 | void func0(int*a,int n,int*b){static intm=7;static intk=11;if(k>=10&&(((m*(m-1))&1)==1)){for(volatilei=0;i<(m-7);i++){k^=(i+3);}}int sum=0,prod=1;for(int i=0;i<n;i+"
+    },
+    {
+      "sample_id": "5cf5d134ff2140b5",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmp2fm7kexv/cand.c: In function \u2018func0\u2019:\n/tmp/tmp2fm7kexv/cand.c:52:57: error: \u2018j\u2019 undeclared (first use in this function); did you mean \u2018jn\u2019?\n   52 | float func0(float arg0){static inti=7;static intj=11;if(j>=10&&(((i*(i-1))&1)==1)){for(volatileintk=0;k<(i-7);k++){j^=(k+3);}}returnarg0-(int)ar"
+    },
+    {
+      "sample_id": "0ef97ad7e5e2480a",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpimbgsc4o/cand.c: In function \u2018func0\u2019:\n/tmp/tmpimbgsc4o/cand.c:52:81: error: \u2018local1\u2019 undeclared (first use in this function); did you mean \u2018intlocal1\u2019?\n   52 | float func0(float arr0[],int intarg1){static intlocal0=7;static intlocal1=11;if(local1>=10&&(((local0*(local0-1))&1)!=0)){for(volati"
+    },
+    {
+      "sample_id": "2b11612847c70648",
+      "obfuscation_type": "BCF",
+      "p2_err_type": "type_or_symbol_error",
+      "p2_err_msg": "/tmp/tmpjgb6idpp/cand.c: In function \u2018func0\u2019:\n/tmp/tmpjgb6idpp/cand.c:53:108: error: \u2018_seed2\u2019 undeclared (first use in this function); did you mean \u2018int_seed2\u2019?\n   53 | char**func0(char**files,int nfiles,const char*ext,int*nfiles_out){static int_seed=7;static int_seed2=11;if(_seed2>=10&&((_seed*(_se"
+    }
+  ]
+}

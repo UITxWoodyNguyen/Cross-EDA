@@ -1,0 +1,11 @@
+system,dataset_group,bleu_pct,semantic_pct,delta_entropy,halstead_effort,source
+Paper_Clean_Reference,Reference,100.0,100.0,5.61,77500.0,arXiv BinDeObfBench
+Paper_ChatDEOB_7B_BCF,SingleObf,63.97,72.45,,,RQ1 x64-O0 BCF
+Paper_ReCopilot_7B_BCF,SingleObf,33.1,71.17,,,RQ1 x64-O0 BCF
+Paper_D810_BCF,SingleObf,82.96,,,,RQ1 x64-O0 BCF
+Paper_DeepSeekR1_L6,MultiLevel,,62.89,,369200.0,RQ2 Level-6
+Paper_ChatDEOB_L6,MultiLevel,,58.3,,401500.0,RQ2 Level-6
+Clean_Reference,Stratified_ALL,100.0,99.99,4.83,41530.31,Local_EDA_BugFixed
+Local_Qwen2.5_Coder_7B,Stratified_ALL,8.86,61.89,4.72,54125.22,Local_EDA_BugFixed
+Obfuscated_Input_Floor,Stratified_ALL,7.45,62.4,4.85,84796.5,Local_EDA_BugFixed
+Repo_Preexisting_LLM,Stratified_ALL,13.54,62.0,4.85,47830.65,Local_EDA_BugFixed
